@@ -1,0 +1,21 @@
+.obsidian/workspace.json
+.obsidian/workspaces.json
+.trash/
+.DS_Store
+Thumbs.db
+
+# 本地私密内容与凭据
+private/
+secrets/
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+
+# 可重建的检索索引
+.index/
+.rag/
+vector-store/
+
