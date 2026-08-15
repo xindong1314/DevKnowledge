@@ -31,6 +31,8 @@ rg --line-number --glob "*.md" "关键词" E:\DevKnowledge
 - [技术决策](60-decisions/README.md)
 - [项目复盘](70-retrospectives/README.md)
 - [资料来源](80-sources/README.md)
+- [外部资源](90-external/README.md)
+  - [Awesome DESIGN.md](90-external/awesome-design-md/README.md)
 - [笔记模板](templates/knowledge-note.md)
 
 ## 检索策略
@@ -39,4 +41,3 @@ rg --line-number --glob "*.md" "关键词" E:\DevKnowledge
 2. 架构思想、相似问题和模糊记忆：可使用语义检索。
 3. 找到笔记后读取其来源、适用版本和 `verified_at`。
 4. 笔记与项目现实冲突时，以当前代码、测试和官方文档为准。
-
