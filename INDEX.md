@@ -21,6 +21,7 @@ rg --line-number --glob "*.md" "关键词" E:\DevKnowledge
 - [技术栈](20-stacks/README.md)
   - [Java](20-stacks/java/README.md)
   - [Spring Boot](20-stacks/spring-boot/README.md)
+    - [后端开发规范](20-stacks/spring-boot/backend-conventions.md)
   - [Vue 与 Vite](20-stacks/vue/README.md)
   - [数据库与缓存](20-stacks/databases/README.md)
   - [DevOps](20-stacks/devops/README.md)
